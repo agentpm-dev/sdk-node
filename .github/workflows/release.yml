@@ -23,7 +23,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: agentpm-dev/cli
-          ref: main
+          ref: v0.1.49
           path: .release-cli
       - uses: dtolnay/rust-toolchain@stable
       - name: Build CLI prerequisite

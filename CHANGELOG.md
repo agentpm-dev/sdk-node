@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.19 — Unreleased
+
+- Refresh the SDK introduction, tested first-use instructions, contribution and
+  security-reporting links.
+- Include the MIT license in the npm distribution. Preserve the existing
+  ESM/CommonJS exports, bundled types, loader and Harness API contracts.
+
 ## 0.1.18 — 2026-11-21
 
 - Expose exact Runner-advertised APDS identities through the existing Harness
